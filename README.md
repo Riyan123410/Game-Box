@@ -55,7 +55,7 @@ https://github.com/user-attachments/assets/4fb99204-c38c-4cf3-a958-652ab74721a3
 
 https://github.com/user-attachments/assets/74727405-f719-40be-8c7b-ab0680016501
 
-## Simone Says:
+## Simon Says:
 
 https://github.com/user-attachments/assets/ba02d615-3b81-4bd7-b941-1ac13e21cb9b
 
